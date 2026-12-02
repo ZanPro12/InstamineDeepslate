@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "instaminedeepslate",
+  "version": "${version}",
+  "name": "Instamine Deepslate",
+  "description": "Makes deepslate-family blocks mine like stone by setting destroy speed to 1.5.",
+  "authors": [
+    "ZanPro"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zanpro.instaminedeepslate.InstamineDeepslate"
+    ]
+  },
+  "mixins": [
+    "instaminedeepslate.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": ">=26.2",
+    "java": ">=25"
+  }
+}

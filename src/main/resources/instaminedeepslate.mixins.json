@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.zanpro.instaminedeepslate.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "DeepslateHardnessMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
